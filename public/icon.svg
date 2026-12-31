@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Bobcat Finanzas">
+  <rect width="512" height="512" rx="96" fill="#111827"/>
+  <!-- Accent stripe -->
+  <rect x="64" y="388" width="384" height="22" rx="11" fill="#F59E0B"/>
+  <!-- Stylized Skid-Steer / Bobcat Loader -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Cab -->
+    <path d="M168 256 L192 148 L286 148 L302 256 Z" fill="#F59E0B" stroke="#F59E0B" stroke-width="10"/>
+    <path d="M204 170 L272 170 L282 232 L192 232 Z" fill="#111827"/>
+    <!-- Body -->
+    <rect x="128" y="246" width="188" height="68" rx="16" fill="#F59E0B"/>
+    <rect x="148" y="264" width="44" height="10" rx="5" fill="#111827"/>
+    <rect x="148" y="282" width="44" height="10" rx="5" fill="#111827"/>
+    <!-- Loader Arm -->
+    <path d="M196 196 L326 248 L368 292" stroke="#FFFFFF" stroke-width="24"/>
+    <path d="M196 196 L326 248" stroke="#111827" stroke-width="6"/>
+    <!-- Bucket -->
+    <path d="M358 266 L418 278 L428 332 L346 332 Z" fill="#FFFFFF"/>
+    <path d="M366 322 L416 322" stroke="#F59E0B" stroke-width="8"/>
+    <!-- Wheels -->
+    <circle cx="170" cy="328" r="38" fill="#111827" stroke="#FFFFFF" stroke-width="14"/>
+    <circle cx="170" cy="328" r="11" fill="#F59E0B"/>
+    <circle cx="276" cy="328" r="38" fill="#111827" stroke="#FFFFFF" stroke-width="14"/>
+    <circle cx="276" cy="328" r="11" fill="#F59E0B"/>
+  </g>
+</svg>
